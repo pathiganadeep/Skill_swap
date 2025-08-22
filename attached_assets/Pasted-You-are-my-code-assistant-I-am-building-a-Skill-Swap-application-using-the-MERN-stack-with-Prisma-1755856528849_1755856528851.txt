@@ -1,0 +1,51 @@
+You are my code assistant. I am building a "Skill Swap" application using the MERN stack with Prisma ORM.  
+Please scaffold a clean and linear folder structure for the project with best practices.  
+
+Project requirements:  
+1. **Stack & Tools**:
+   - MERN (MongoDB, Express, React, Node.js)
+   - Prisma ORM for database schema management
+   - Authentication system (JWT-based login & signup with password hashing)
+   - Rate limiting middleware
+   - In-app messaging using Socket.IO
+   - Polyglot persistence (MongoDB for chats & user activity, MySQL for structured relational data like users, reviews, skills)
+   - Deployment ready for Vercel  
+
+2. **Features**:
+   - User profiles with portfolios (skills, experience, projects)
+   - Skill matching algorithm (match learners with teachers)
+   - Rating & review system for exchanges
+   - Real-time messaging using Socket.IO
+   - Secure login & session management  
+
+3. **Folder Structure** (should be linear, modular, and easy to navigate):  
+   - `/client` → React frontend (Vite + Tailwind recommended)  
+     - `/components` (reusable UI components)  
+     - `/pages` (profile, messaging, dashboard, login/signup)  
+     - `/utils` (API helpers, auth hooks)  
+
+   - `/server` → Express + Prisma backend  
+     - `/prisma` (schema.prisma, migrations)  
+     - `/controllers` (auth, profile, skills, reviews, messaging)  
+     - `/routes` (organized per feature)  
+     - `/models` (Prisma models + additional logic if needed)  
+     - `/middlewares` (auth, rate limiting, error handler)  
+     - `/services` (matching algorithm, messaging logic)  
+     - `/config` (db connections for MongoDB + MySQL, env config)  
+     - `/socket` (socket.io setup & events)  
+
+   - `/shared` (common types/interfaces used by both client & server)  
+
+   - Root files:  
+     - `package.json` (workspaces for client + server)  
+     - `.env` (environment variables)  
+     - `README.md` (setup instructions)  
+
+4. **Best Practices**:  
+   - Use environment variables for secrets (JWT secret, DB URLs).  
+   - Implement ESLint + Prettier setup.  
+   - Ensure code is modular (controllers handle logic, routes only define endpoints).  
+   - Add Dockerfile + docker-compose.yml for polyglot persistence setup.  
+
+Please generate this **scaffolded folder structure with boilerplate code** in a clean and professional way so I can immediately start working on features.  
+

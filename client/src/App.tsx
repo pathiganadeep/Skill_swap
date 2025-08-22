@@ -18,10 +18,10 @@ function Router() {
     <Switch>
       <Route path="/" component={HomePage} />
       <Route path="/auth" component={AuthPage} />
-      <ProtectedRoute path="/dashboard" component={DashboardPage} />
-      <ProtectedRoute path="/browse" component={BrowseSkillsPage} />
-      <ProtectedRoute path="/profile/:id?" component={ProfilePage} />
-      <ProtectedRoute path="/messages" component={MessagesPage} />
+      <ProtectedRoute path="/dashboard" component={() => <DashboardPage />} />
+      <ProtectedRoute path="/browse" component={() => <BrowseSkillsPage />} />
+      <ProtectedRoute path="/profile/:id?" component={() => <ProfilePage />} />
+      <ProtectedRoute path="/messages" component={() => <MessagesPage />} />
       <Route component={NotFound} />
     </Switch>
   );
